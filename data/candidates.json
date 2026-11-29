@@ -6784,5 +6784,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-415",
+    "date": "2026-05-27",
+    "title": "US News: Donald Trump's Board of Peace fund sits empty after 4 months despite $7-billion pledge - India Today",
+    "amount": 7,
+    "amount_display": "$7",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWi1MUTdmZUJEZ1E1eU5rM2lWaTIwQzdzUFVpY1Zrb3ZnelpfZWUxaThlVS03akVzdThBS3BOeUxqZTNKQWQwcTluWDhma1RtMzg2ZGZyN0FLUWFhREpmZkx0VHJzcnZweklERWppN3NCV0VmU2w1MWFKUEtqNTJCZzdfc0luTG1ORUtjSGo1Uk9mNVZmYUctd08zVWYwVm02MHlEdmpmMTZiSkZJbW92YnNoX3RRNGF1aHAtVVA1bWNnMUs5cHJfOWViM0QzU3lOWExDV0RTVDllX0k?oc=5\" target=\"_blank\">US News: Donald Trump's Board of Peace fund sits empty after 4 months despite $7-billion pledge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">India Today</font>",
+    "sources": [
+      {
+        "name": "India Today",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWi1MUTdmZUJEZ1E1eU5rM2lWaTIwQzdzUFVpY1Zrb3ZnelpfZWUxaThlVS03akVzdThBS3BOeUxqZTNKQWQwcTluWDhma1RtMzg2ZGZyN0FLUWFhREpmZkx0VHJzcnZweklERWppN3NCV0VmU2w1MWFKUEtqNTJCZzdfc0luTG1ORUtjSGo1Uk9mNVZmYUctd08zVWYwVm02MHlEdmpmMTZiSkZJbW92YnNoX3RRNGF1aHAtVVA1bWNnMUs5cHJfOWViM0QzU3lOWExDV0RTVDllX0k?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
