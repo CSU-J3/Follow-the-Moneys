@@ -6802,5 +6802,41 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-416",
+    "date": "2026-02-16",
+    "title": "Trump's Board of Peace pledges over $5 billion for Gaza rebuilding - Daily Tribune",
+    "amount": 5000000000,
+    "amount_display": "$5B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVFkRzlQX3pkN2EyVVZ0YThZcUo1OHFXdTk0ZzlzaUJCNkZULXVDN0UzejZ6NVp2U1ZzT2E1SFJWaEhKYjg2emxjM0tzRzNJazBTVUx0WWFjN2puWFlKVHdJX3pyazFyRG5HUEUtdU9ZZUJZdWw1cmdxODRYc3U5d2ZIdjkySXIxekE1eWRPRUxSczlHMGlyWHlGUjhkd2c?oc=5\" target=\"_blank\">Trump's Board of Peace pledges over $5 billion for Gaza rebuilding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Tribune</font>",
+    "sources": [
+      {
+        "name": "Daily Tribune",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVFkRzlQX3pkN2EyVVZ0YThZcUo1OHFXdTk0ZzlzaUJCNkZULXVDN0UzejZ6NVp2U1ZzT2E1SFJWaEhKYjg2emxjM0tzRzNJazBTVUx0WWFjN2puWFlKVHdJX3pyazFyRG5HUEUtdU9ZZUJZdWw1cmdxODRYc3U5d2ZIdjkySXIxekE1eWRPRUxSczlHMGlyWHlGUjhkd2c?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-417",
+    "date": "2026-02-19",
+    "title": "Board of Peace Members Pledge $7 Billion for Gaza Relief - POLITIS - To the point",
+    "amount": 7000000000,
+    "amount_display": "$7B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxObFJGSHNDYXJ0UGdCTC1sU040Q0VxeDVjOTVFWHdmZk9BX2c4UU9UTEhnVEw4elY1ME1tcWpiWkkyT0U2aDlLZnB5VFc0ODRTRFVaVXlKYUNKLTFOUTdpaTBJeEZ1RjJxdGVGSmJaaGFMWFVWRm5VM1hnS0YwbWR3RjZiQWd3RU0tbDNCd2hOVm90bVBNbHVRV1lR?oc=5\" target=\"_blank\">Board of Peace Members Pledge $7 Billion for Gaza Relief</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">POLITIS - To the point</font>",
+    "sources": [
+      {
+        "name": "POLITIS - To the point",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFJGSHNDYXJ0UGdCTC1sU040Q0VxeDVjOTVFWHdmZk9BX2c4UU9UTEhnVEw4elY1ME1tcWpiWkkyT0U2aDlLZnB5VFc0ODRTRFVaVXlKYUNKLTFOUTdpaTBJeEZ1RjJxdGVGSmJaaGFMWFVWRm5VM1hnS0YwbWR3RjZiQWd3RU0tbDNCd2hOVm90bVBNbHVRV1lR?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
