@@ -6838,5 +6838,41 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-418",
+    "date": "2026-12-03",
+    "title": "Indonesia Allocates US$1 Million to Help Palestinians Rebuild Gaza's Economy - Tempo.co English",
+    "amount": 1000000,
+    "amount_display": "$1M",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHBaR0xUZ2tNS1ZuQlF2UGh0YWFqbG0xOUIyZlJoZFBILUJ2RXV1XzVxaWpURkNRU1NUcG9LRGIyR1lJZ3RaV3FJeEM4M21uSnRSM21OMG1vbHBmUFFnbkcyRVZRY0VPTTBIemw4aVdDNHdRd1JZRTlmS0JoVllVNTRCUWRGeU9wSWJJTFlFRVlyWHZvTDlaeUFHaGV0YWJha2FoMEgzNHlmNHM?oc=5\" target=\"_blank\">Indonesia Allocates US$1 Million to Help Palestinians Rebuild Gaza's Economy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tempo.co English</font>",
+    "sources": [
+      {
+        "name": "Tempo.co English",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHBaR0xUZ2tNS1ZuQlF2UGh0YWFqbG0xOUIyZlJoZFBILUJ2RXV1XzVxaWpURkNRU1NUcG9LRGIyR1lJZ3RaV3FJeEM4M21uSnRSM21OMG1vbHBmUFFnbkcyRVZRY0VPTTBIemw4aVdDNHdRd1JZRTlmS0JoVllVNTRCUWRGeU9wSWJJTFlFRVlyWHZvTDlaeUFHaGV0YWJha2FoMEgzNHlmNHM?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-419",
+    "date": "2026-11-06",
+    "title": "Türkiye allocates $400M for lunar mission, Somali spaceport | Science News - Yeni Şafak English",
+    "amount": 400000000,
+    "amount_display": "$400M",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxORzJWeENnYlJzTURZLUpBblJLOVEzS09DcVhwUWx3NEpVbjNtaFFoMk9WeHJjWnBnMnpwTmpyZUUyWjJtcE5tZG14a0xZaTI2anNUb0VhLUo0eUQyT05qcXdtQ2FEbjVyQkUwcENyT2tBTmJFdlQ2WkJtZGxURjdGSEFRWEhNMHlZbFNHNGZzbkZnYjlhMkRlT3E0ODZiMUEwQUlB?oc=5\" target=\"_blank\">Türkiye allocates $400M for lunar mission, Somali spaceport | Science News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yeni Şafak English</font>",
+    "sources": [
+      {
+        "name": "Yeni Şafak English",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzJWeENnYlJzTURZLUpBblJLOVEzS09DcVhwUWx3NEpVbjNtaFFoMk9WeHJjWnBnMnpwTmpyZUUyWjJtcE5tZG14a0xZaTI2anNUb0VhLUo0eUQyT05qcXdtQ2FEbjVyQkUwcENyT2tBTmJFdlQ2WkJtZGxURjdGSEFRWEhNMHlZbFNHNGZzbkZnYjlhMkRlT3E0ODZiMUEwQUlB?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
