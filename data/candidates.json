@@ -6892,5 +6892,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" billion"
+  },
+  {
+    "id": "ev-421",
+    "date": "2026-09-24",
+    "title": "Trump's Board of Peace proposes $3.1b blueprint to begin Gaza reconstruction, World News - AsiaOne.com",
+    "amount": 3100000000,
+    "amount_display": "$3.1B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPM0tmMl9NcGFsYXFaWEJFU0dfd0YyTmFlSnJMcFFhdVNTY0pDVl85N3dwcXQzcUlMeVJYUVhkUUo2dGp5bnhSZkJYOVZBNWNGN1NRRFBZYjE3MTJFbFpWZERINEFMSU5KOHA4bmJHOERsQTJySlNYVzdOSW9tR254QXVpbkJqN1RnN1gySXFTY1VFZVlheTQ3REhiT0xRZw?oc=5\" target=\"_blank\">Trump's Board of Peace proposes $3.1b blueprint to begin Gaza reconstruction, World News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AsiaOne.com</font>",
+    "sources": [
+      {
+        "name": "AsiaOne.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0tmMl9NcGFsYXFaWEJFU0dfd0YyTmFlSnJMcFFhdVNTY0pDVl85N3dwcXQzcUlMeVJYUVhkUUo2dGp5bnhSZkJYOVZBNWNGN1NRRFBZYjE3MTJFbFpWZERINEFMSU5KOHA4bmJHOERsQTJySlNYVzdOSW9tR254QXVpbkJqN1RnN1gySXFTY1VFZVlheTQ3REhiT0xRZw?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" billion"
   }
 ]
