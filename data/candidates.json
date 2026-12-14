@@ -6910,5 +6910,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" billion"
+  },
+  {
+    "id": "ev-422",
+    "date": "2019-08-13",
+    "title": "Boeing allocates $50 million in 'near-term' relief for 737 MAX victims' families - The Jakarta Post",
+    "amount": 50000000,
+    "amount_display": "$50M",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVURMcTF2b3lBSzFYMHVBZWNxSXhJRVlJM21paWdnWHRfYWRYT0tLdFhmUW9SM2tkczNOQkZxbFRyN2k1NVczWGtLWDZrZVdkNDhoMWpjckl2amN2TmhEd255UXRsNXZTQWZ1R2ZpaUhYLXRpcm5FOThnUkdwdlZPS2hkUkx6bmRjb1NTa2k0di1kdkFKM2xqaW1iYk8wQWlBSmU1TU8tSGhpX2E5cEVuUG95UFB0UEpRMEI2NWVNaGE?oc=5\" target=\"_blank\">Boeing allocates $50 million in 'near-term' relief for 737 MAX victims' families</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jakarta Post</font>",
+    "sources": [
+      {
+        "name": "The Jakarta Post",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVURMcTF2b3lBSzFYMHVBZWNxSXhJRVlJM21paWdnWHRfYWRYT0tLdFhmUW9SM2tkczNOQkZxbFRyN2k1NVczWGtLWDZrZVdkNDhoMWpjckl2amN2TmhEd255UXRsNXZTQWZ1R2ZpaUhYLXRpcm5FOThnUkdwdlZPS2hkUkx6bmRjb1NTa2k0di1kdkFKM2xqaW1iYk8wQWlBSmU1TU8tSGhpX2E5cEVuUG95UFB0UEpRMEI2NWVNaGE?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
