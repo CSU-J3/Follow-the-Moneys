@@ -6946,5 +6946,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-424",
+    "date": "2026-11-30",
+    "title": "Indonesia's Aid to Palestine Nears US$40 Million, Deputy Minister Says - Tempo.co English",
+    "amount": 40000000,
+    "amount_display": "$40M",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2FfQ1JsaVhwVVZ2UXVTaWVMTmJwdEMwNkFsOTN6SGhFYlRYTGtfaGFLNXNjaDhlUzBTRjlBd3VxS1htNktQWE9BWnp0VmVrZ2xQLUdiaXRKN1pmcEdKWGVydDN4VE8zbGxVZDJLbXlfQ2ViaXUyY05SdWVMNFNUMzNDZk1rYmlCNl9sQmFVRUM4dllMaWtPOTl2NURzS09lamc?oc=5\" target=\"_blank\">Indonesia's Aid to Palestine Nears US$40 Million, Deputy Minister Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tempo.co English</font>",
+    "sources": [
+      {
+        "name": "Tempo.co English",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2FfQ1JsaVhwVVZ2UXVTaWVMTmJwdEMwNkFsOTN6SGhFYlRYTGtfaGFLNXNjaDhlUzBTRjlBd3VxS1htNktQWE9BWnp0VmVrZ2xQLUdiaXRKN1pmcEdKWGVydDN4VE8zbGxVZDJLbXlfQ2ViaXUyY05SdWVMNFNUMzNDZk1rYmlCNl9sQmFVRUM4dllMaWtPOTl2NURzS09lamc?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
