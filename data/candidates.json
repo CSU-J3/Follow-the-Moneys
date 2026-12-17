@@ -6928,5 +6928,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-423",
+    "date": "2026-12-15",
+    "title": "Trump commits $10 billion for Board of Peace, others pledge $7 billion for Gaza relief - WJAR",
+    "amount": 10000000000,
+    "amount_display": "$10B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMi-AJBVV95cUxNN2NSdkdLRm5tb0lsdUNtUmVuVzJIUnhzWVU3a241M1lqbi0zX3kybjlaT3EwM3JBb0dQeXJvb0hzMDZBSFlkbXQxQ2pMX2gtNU5zbV9hNHpiMjZGZUNPdTk1Y3FXTmJkcE9WLXZsbUV3b3ZjVm9CTnZYRkE4Rk02M0QwTnA5VG1wZ1pRaGlucDlfUmpRbEY4azAwUTNKMEFvSS1PaDBad0c1ODlyUVFIb2pvVE5ZODZBYnZPc0YwR0h1LTFBbWY1aC1LQXpwcVpERTBlWjRBYmxuME1TUEZpeEJkVGRTd0xXRXY1bE85ZVkxNXJMOGdOWUY1VTNuVVhzQWZQRTdQMi1VRHAtUVdDWlJ2SHdtd1FwdGYzem92R0QxZG5Wc2cybGdybGlTenJJVlVoLWZ3WXFPaTN6LVNLUzdXbWJuOW1wUklVQVNINUpMeHludlBnWndkcXJJakhDOTdfSm13LUhPX3BNdjFaRmZZQTAzQTFt?oc=5\" target=\"_blank\">Trump commits $10 billion for Board of Peace, others pledge $7 billion for Gaza relief</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WJAR</font>",
+    "sources": [
+      {
+        "name": "WJAR",
+        "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNN2NSdkdLRm5tb0lsdUNtUmVuVzJIUnhzWVU3a241M1lqbi0zX3kybjlaT3EwM3JBb0dQeXJvb0hzMDZBSFlkbXQxQ2pMX2gtNU5zbV9hNHpiMjZGZUNPdTk1Y3FXTmJkcE9WLXZsbUV3b3ZjVm9CTnZYRkE4Rk02M0QwTnA5VG1wZ1pRaGlucDlfUmpRbEY4azAwUTNKMEFvSS1PaDBad0c1ODlyUVFIb2pvVE5ZODZBYnZPc0YwR0h1LTFBbWY1aC1LQXpwcVpERTBlWjRBYmxuME1TUEZpeEJkVGRTd0xXRXY1bE85ZVkxNXJMOGdOWUY1VTNuVVhzQWZQRTdQMi1VRHAtUVdDWlJ2SHdtd1FwdGYzem92R0QxZG5Wc2cybGdybGlTenJJVlVoLWZ3WXFPaTN6LVNLUzdXbWJuOW1wUklVQVNINUpMeHludlBnWndkcXJJakhDOTdfSm13LUhPX3BNdjFaRmZZQTAzQTFt?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
