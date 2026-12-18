@@ -6964,5 +6964,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-425",
+    "date": "2026-03-16",
+    "title": "Kushner breaks pledge, seeks $5 billion more from foreign governments - Popular Information | Judd Legum",
+    "amount": 5000000000,
+    "amount_display": "$5B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE42S2Jva3hBUS1rRnlzS3Z1Zld0RW5EaGZrelJwb2tfNnV6S2dnZFNyZmpHbEtjUVhCTThPTC1SRkl5eWNfRTFuVjBGT2d4Ql9yaFR0LU1sUEJRYWQ0QmVHRGk0WnNkZHRIc1V0dg?oc=5\" target=\"_blank\">Kushner breaks pledge, seeks $5 billion more from foreign governments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Popular Information | Judd Legum</font>",
+    "sources": [
+      {
+        "name": "Popular Information | Judd Legum",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42S2Jva3hBUS1rRnlzS3Z1Zld0RW5EaGZrelJwb2tfNnV6S2dnZFNyZmpHbEtjUVhCTThPTC1SRkl5eWNfRTFuVjBGT2d4Ql9yaFR0LU1sUEJRYWQ0QmVHRGk0WnNkZHRIc1V0dg?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
