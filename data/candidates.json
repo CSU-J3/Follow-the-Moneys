@@ -6982,5 +6982,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-426",
+    "date": "2026-12-19",
+    "title": "Board of Peace Unveils $2.45 Billion Blueprint to Begin Gaza Reconstruction - UG Diplomat",
+    "amount": 2450000000,
+    "amount_display": "$2.45B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPR25pZEdqeHVxcFVXeFI5aHR3ZXBTTUJhR3ZhWFdBRVFiSU5yZFI5bGpwSXJhdkQ2OVkyX0gya0FIemM4cTlCbjVERm1TbVZPejNSLXJ1M0pscVgwcWhJMEgwZW51c1A2RF9pMWhVM2MzZjQ4cklGZWpRNGptWmxFOEtRbjI4TEo5NXdFMzFSZ25STkRpZVZueHZaN1lKUDdxRTBMYjZoZDdvOVFJ?oc=5\" target=\"_blank\">Board of Peace Unveils $2.45 Billion Blueprint to Begin Gaza Reconstruction</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UG Diplomat</font>",
+    "sources": [
+      {
+        "name": "UG Diplomat",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR25pZEdqeHVxcFVXeFI5aHR3ZXBTTUJhR3ZhWFdBRVFiSU5yZFI5bGpwSXJhdkQ2OVkyX0gya0FIemM4cTlCbjVERm1TbVZPejNSLXJ1M0pscVgwcWhJMEgwZW51c1A2RF9pMWhVM2MzZjQ4cklGZWpRNGptWmxFOEtRbjI4TEo5NXdFMzFSZ25STkRpZVZueHZaN1lKUDdxRTBMYjZoZDdvOVFJ?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
