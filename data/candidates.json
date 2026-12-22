@@ -7162,5 +7162,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-436",
+    "date": "2026-12-22",
+    "title": "Fifa funding furore Infantino sidelined council over $75m pledge to Trump project | The Guardian - newspaper - Magzter",
+    "amount": 75000000,
+    "amount_display": "$75M",
+    "category": "international",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ3hxeTJTczg1Wm82Rnh5eDJVWDZYbS1fRDI2SkRvX2cxNzk5dzI1ZGJ1c3BKbnBabTg4dV9iYmxxb1FacmZMbVVuSDBXVFlaZHdrc3dhZEJTV0RYTVdoWUFlMnAwWF9VQnR2RVdSUHVQb3drVXZ2QmduVHBOck9xX3BsZkZkQ2lxOFR2WTFTNklBYzdVYTFHZzk1Q1o1WGxQWm5wR21LbGxuRl9teWtKY2ItenNDUEFCQW9pNUQySDRwZ3ZSMENsZklGMWVhNkNn?oc=5\" target=\"_blank\">Fifa funding furore Infantino sidelined council over $75m pledge to Trump project | The Guardian - newspaper</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Magzter</font>",
+    "sources": [
+      {
+        "name": "Magzter",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ3hxeTJTczg1Wm82Rnh5eDJVWDZYbS1fRDI2SkRvX2cxNzk5dzI1ZGJ1c3BKbnBabTg4dV9iYmxxb1FacmZMbVVuSDBXVFlaZHdrc3dhZEJTV0RYTVdoWUFlMnAwWF9VQnR2RVdSUHVQb3drVXZ2QmduVHBOck9xX3BsZkZkQ2lxOFR2WTFTNklBYzdVYTFHZzk1Q1o1WGxQWm5wR21LbGxuRl9teWtKY2ItenNDUEFCQW9pNUQySDRwZ3ZSMENsZklGMWVhNkNn?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
