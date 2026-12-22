@@ -7144,5 +7144,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" fund"
+  },
+  {
+    "id": "ev-435",
+    "date": "2026-12-22",
+    "title": "FIFA chief's $75m pledge to Trump peace body was made without internal approval, report says - 헤럴드경제",
+    "amount": 75000000,
+    "amount_display": "$75M",
+    "category": "international",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wMHFoMThPTFo2aGRZNW5QZlFHQnJqM2xUbUZvUWFqeVJIUXFzWFA5dXYzR25VcmZ3dGpUdFh0WExOcm0tSGZwMVZXYWlqNlF1N0ZyZjdJcw?oc=5\" target=\"_blank\">FIFA chief's $75m pledge to Trump peace body was made without internal approval, report says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>",
+    "sources": [
+      {
+        "name": "헤럴드경제",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wMHFoMThPTFo2aGRZNW5QZlFHQnJqM2xUbUZvUWFqeVJIUXFzWFA5dXYzR25VcmZ3dGpUdFh0WExOcm0tSGZwMVZXYWlqNlF1N0ZyZjdJcw?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
