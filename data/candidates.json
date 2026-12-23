@@ -7180,5 +7180,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-437",
+    "date": "2026-12-23",
+    "title": "Wednesday briefing: Infantino bypassed FIFA council over $75 million Board of Peace investment pledge - Football Finance Data",
+    "amount": 75000000,
+    "amount_display": "$75M",
+    "category": "international",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFZ6WmI1NmlzNnFkY0xjTzZNU1NkUVdDcGRzTXRlM1VlLU91LTNwZDJPbXZRN2xoVS1LYk1fdkFaR011c0hYemYtbmJMNFJUamItTG1obnR2RWlkRVoyR0wwODVvLTl1MDU1dEZEekNiWE4zWUxYWmFtbGZIYmdMVURhQ1lhMVhUalJtT1BoSWxXR3paNVh1dnRWNngxdzJUbVNRNFpJb2MzRktrTWRWa1RjOW85UnZUbFF2Zi05RQ?oc=5\" target=\"_blank\">Wednesday briefing: Infantino bypassed FIFA council over $75 million Board of Peace investment pledge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football Finance Data</font>",
+    "sources": [
+      {
+        "name": "Football Finance Data",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFZ6WmI1NmlzNnFkY0xjTzZNU1NkUVdDcGRzTXRlM1VlLU91LTNwZDJPbXZRN2xoVS1LYk1fdkFaR011c0hYemYtbmJMNFJUamItTG1obnR2RWlkRVoyR0wwODVvLTl1MDU1dEZEekNiWE4zWUxYWmFtbGZIYmdMVURhQ1lhMVhUalJtT1BoSWxXR3paNVh1dnRWNngxdzJUbVNRNFpJb2MzRktrTWRWa1RjOW85UnZUbFF2Zi05RQ?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
