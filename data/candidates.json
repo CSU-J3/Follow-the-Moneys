@@ -7198,5 +7198,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-438",
+    "date": "2018-10-18",
+    "title": "Tunisia allocates $19.5m to support rural women - Middle East Monitor",
+    "amount": 19500000,
+    "amount_display": "$20M",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPNWJLVmg1NlU0UDdSVTd2SlZXOVVPZWtaU0JIUXYzOG9TR21XVXo2V0pDUEZMbXpMeXAzUjZzQ05UVURsMXpEYVN6ei1GZ1lFcXJIRlNOVktvMlhQd1JteDhqdmhmd0hPUUNXLTZMUC1Xb1dIS3ZFYTA4dGFZNEFTOUY5d3BvWFQ4ZHZKQ2tJMWhhcW5W0gGaAUFVX3lxTE5KUG1xU1dMUEppWDlSTU5WM0lxMUNCNGFDb09XR0k0dXYxN1gxRlFDb0d2b1ZNbmxhaW5xM3k3VWdfMTkxZlZqZVg1bl8ta0NFWktPZE1rZmhuZFNMQlNMcnk2aUtyU0xwMlZkNmJzSmVXalhRazlkOG02ZWZJWktuTDBxRDZXWDBCYkx3WjNQRk10UjA5UGRGb0E?oc=5\" target=\"_blank\">Tunisia allocates $19.5m to support rural women</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Monitor</font>",
+    "sources": [
+      {
+        "name": "Middle East Monitor",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNWJLVmg1NlU0UDdSVTd2SlZXOVVPZWtaU0JIUXYzOG9TR21XVXo2V0pDUEZMbXpMeXAzUjZzQ05UVURsMXpEYVN6ei1GZ1lFcXJIRlNOVktvMlhQd1JteDhqdmhmd0hPUUNXLTZMUC1Xb1dIS3ZFYTA4dGFZNEFTOUY5d3BvWFQ4ZHZKQ2tJMWhhcW5W0gGaAUFVX3lxTE5KUG1xU1dMUEppWDlSTU5WM0lxMUNCNGFDb09XR0k0dXYxN1gxRlFDb0d2b1ZNbmxhaW5xM3k3VWdfMTkxZlZqZVg1bl8ta0NFWktPZE1rZmhuZFNMQlNMcnk2aUtyU0xwMlZkNmJzSmVXalhRazlkOG02ZWZJWktuTDBxRDZXWDBCYkx3WjNQRk10UjA5UGRGb0E?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
