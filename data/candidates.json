@@ -7216,5 +7216,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-439",
+    "date": "2026-12-22",
+    "title": "FIFA chief bypassed committees in $75m Trump-backed Gaza pledge with ‘clear political implications’: Report - خبرگزاری بین المللی قدس",
+    "amount": 75000000,
+    "amount_display": "$75M",
+    "category": "international",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbXVMZzBUU0RsLWJVLW95ZXpsczBVSC1RcjJnQy1uaUhuLUR5NkRnaDc4Vi1DeWk1d1ZOSEp6dkRwU1hSMXRtbXFnTVpTOElreEREUnJFN05TS3pfQkQyVGdYS1lwZTYxbUJuVHVOWTlERjVZeXNSUmI3OHRDbjJlaEgyczRZTWkwdm5hR0ZPMEZiUWI1R1pVNHFhbHN0Sk1UdVhfSzJvV0NCb2FJbHJzMnFJV2w3ODNaaUp1YlROMFV0VEtJQVp4Z2ZOVEltcDd1czF1VkZIcHNzSm9yS0FJLTNrRGVQZlI0?oc=5\" target=\"_blank\">FIFA chief bypassed committees in $75m Trump-backed Gaza pledge with ‘clear political implications’: Report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">خبرگزاری بین المللی قدس</font>",
+    "sources": [
+      {
+        "name": "خبرگزاری بین المللی قدس",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbXVMZzBUU0RsLWJVLW95ZXpsczBVSC1RcjJnQy1uaUhuLUR5NkRnaDc4Vi1DeWk1d1ZOSEp6dkRwU1hSMXRtbXFnTVpTOElreEREUnJFN05TS3pfQkQyVGdYS1lwZTYxbUJuVHVOWTlERjVZeXNSUmI3OHRDbjJlaEgyczRZTWkwdm5hR0ZPMEZiUWI1R1pVNHFhbHN0Sk1UdVhfSzJvV0NCb2FJbHJzMnFJV2w3ODNaaUp1YlROMFV0VEtJQVp4Z2ZOVEltcDd1czF1VkZIcHNzSm9yS0FJLTNrRGVQZlI0?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
