@@ -7234,5 +7234,41 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-440",
+    "date": "2023-11-28",
+    "title": "Germany: president allocates $7.6m for Israeli settlement - Middle East Monitor",
+    "amount": 7600000,
+    "amount_display": "$8M",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGpTUGNLRFlMRnpZeVV5b2pSV1Z2c3dYS212OUFTNnRUTW9DY0VxOUZvb1lXa001M3JWSGY1YnNvRlZFYnlxTUtTVk5wZ1BhQXNjZVV6clk2Z0ZtWTVzYS1sVERVdUdkcU92QTRON2NWWXU0ME83S2EwRE5WR1NOYUNjU3c4dTdydTVpSXVxcmtpNmlWRVdXSjFZYUVuMUnSAaQBQVVfeXFMTTZFVU9rcGV2R3dyT3pCcjQxcVM0ZldTdkV4Ti10azJleTgteE8xTVFfVHZyU0ItLUFFeFYyYmNxVjF0cktNZ1pXN1J6NnpsZHROVGU3ejZaVGYzbW1iWHhpY01uMDFFMXo2TjJ3ZF9jSi1yNzVfYU9WTmFVeFlDUURIYjdFcG1PaVFwQkVzNVNDNF9ibnYxSHdsNzlPTm8yYXBGbVo?oc=5\" target=\"_blank\">Germany: president allocates $7.6m for Israeli settlement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Monitor</font>",
+    "sources": [
+      {
+        "name": "Middle East Monitor",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGpTUGNLRFlMRnpZeVV5b2pSV1Z2c3dYS212OUFTNnRUTW9DY0VxOUZvb1lXa001M3JWSGY1YnNvRlZFYnlxTUtTVk5wZ1BhQXNjZVV6clk2Z0ZtWTVzYS1sVERVdUdkcU92QTRON2NWWXU0ME83S2EwRE5WR1NOYUNjU3c4dTdydTVpSXVxcmtpNmlWRVdXSjFZYUVuMUnSAaQBQVVfeXFMTTZFVU9rcGV2R3dyT3pCcjQxcVM0ZldTdkV4Ti10azJleTgteE8xTVFfVHZyU0ItLUFFeFYyYmNxVjF0cktNZ1pXN1J6NnpsZHROVGU3ejZaVGYzbW1iWHhpY01uMDFFMXo2TjJ3ZF9jSi1yNzVfYU9WTmFVeFlDUURIYjdFcG1PaVFwQkVzNVNDNF9ibnYxSHdsNzlPTm8yYXBGbVo?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-441",
+    "date": "2016-05-04",
+    "title": "Morocco allocates $188 million to fight corruption - Middle East Monitor",
+    "amount": 188000000,
+    "amount_display": "$188M",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjNkUnRrcC14Z3Z3MEdqRk11T2tmRDNYYVUzQi1lRm8yVUFMcjhzYnRrbl9jYXFZMlpYLUFKcGlIOXMxR0VnWXVJaGNfWGd2V29EdzlNS0Z3Zm9ZYlg4X3I2dXA5ZkpHY1B0NFdOcmUtVld5ZnNLX1lCQ2IteWlYbV9UWjVZSXZ3LXF3RENIXzNpOTZqajI3Q9IBngFBVV95cUxPZldWdHFTaG50Z1dFREJIQ0x0azd5cDkwbnoxWkUxQURsb3NTRjBDWmViN1dNRFBtMEU3QURLX3BtTDZaZnd2TWE4OWZjVEVHTGd5LXlFZ0htQzVvMnpmQ1ZlaU1tTXZFYmFXTjQ5VUZmRS1remVmNWgxTWlpOHM1Sy10OF9xM0g3bnl2OEJkLXktOE1oU3I1dk12ZXp5Zw?oc=5\" target=\"_blank\">Morocco allocates $188 million to fight corruption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Monitor</font>",
+    "sources": [
+      {
+        "name": "Middle East Monitor",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjNkUnRrcC14Z3Z3MEdqRk11T2tmRDNYYVUzQi1lRm8yVUFMcjhzYnRrbl9jYXFZMlpYLUFKcGlIOXMxR0VnWXVJaGNfWGd2V29EdzlNS0Z3Zm9ZYlg4X3I2dXA5ZkpHY1B0NFdOcmUtVld5ZnNLX1lCQ2IteWlYbV9UWjVZSXZ3LXF3RENIXzNpOTZqajI3Q9IBngFBVV95cUxPZldWdHFTaG50Z1dFREJIQ0x0azd5cDkwbnoxWkUxQURsb3NTRjBDWmViN1dNRFBtMEU3QURLX3BtTDZaZnd2TWE4OWZjVEVHTGd5LXlFZ0htQzVvMnpmQ1ZlaU1tTXZFYmFXTjQ5VUZmRS1remVmNWgxTWlpOHM1Sy10OF9xM0g3bnl2OEJkLXktOE1oU3I1dk12ZXp5Zw?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
