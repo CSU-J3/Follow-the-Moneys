@@ -7270,5 +7270,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-442",
+    "date": "2021-08-05",
+    "title": "IMF allocates $860m in aid to Lebanon - Middle East Monitor",
+    "amount": 860000000,
+    "amount_display": "$860M",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTFkM0FudklXdWVXeVBrY2plSkl2UlJHeGp4S201V1VIVTJLVWYzU3pkZUk3RVJUdS1uVm9leHNyRFdSaVFHQUdIRTJ6WlZKZzlWTUFoR0Z4a0ozTW96WE15Si1abVIwRXZLMkRxZk1Cdy05bnFROUZ0WVBta0hPdEppd2xkc1nSAYwBQVVfeXFMTWZEZ3JFdDR2NFBmQTRINzBpdXY3SzJSRk96RWpsR1YtZkZBdVh3a2lZWVVKT2xrUnBQZDdSRHdKRFk5dGNJZTFfLURURFI3dVF5UFduUzU0ZFFwSE1lbzdYNnF0X283el9NWUh0dFdQMGRabi1nSE9wQVIwb3FzdEs2TmRQbVBFaGVxR3U?oc=5\" target=\"_blank\">IMF allocates $860m in aid to Lebanon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Middle East Monitor</font>",
+    "sources": [
+      {
+        "name": "Middle East Monitor",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTFkM0FudklXdWVXeVBrY2plSkl2UlJHeGp4S201V1VIVTJLVWYzU3pkZUk3RVJUdS1uVm9leHNyRFdSaVFHQUdIRTJ6WlZKZzlWTUFoR0Z4a0ozTW96WE15Si1abVIwRXZLMkRxZk1Cdy05bnFROUZ0WVBta0hPdEppd2xkc1nSAYwBQVVfeXFMTWZEZ3JFdDR2NFBmQTRINzBpdXY3SzJSRk96RWpsR1YtZkZBdVh3a2lZWVVKT2xrUnBQZDdSRHdKRFk5dGNJZTFfLURURFI3dVF5UFduUzU0ZFFwSE1lbzdYNnF0X283el9NWUh0dFdQMGRabi1nSE9wQVIwb3FzdEs2TmRQbVBFaGVxR3U?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
