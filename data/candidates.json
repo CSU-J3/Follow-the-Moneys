@@ -7288,5 +7288,59 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-443",
+    "date": "2026-12-22",
+    "title": "Exclusive | Infantino Pledged $75 Million at Trump’s Board of Peace—and Left FIFA in the Dark - WSJ",
+    "amount": 75000000,
+    "amount_display": "$75M",
+    "category": "international",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0pyd0NqRlJwWFVXdkt5SDRQc1BpaUg0QlQ2TEtXV2VBbmxpUl9HVFg4U1lrVkE2TEJqYjI1dEg3ZlJnaUZFZmROQ2VmQi12czg4ZjAzalJNTlRNa054TWhaTG9XX1h6YjF2c040anFRNmppUEVlME5GTkQ0eE9scE56TWk?oc=5\" target=\"_blank\">Exclusive | Infantino Pledged $75 Million at Trump’s Board of Peace—and Left FIFA in the Dark</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+    "sources": [
+      {
+        "name": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0pyd0NqRlJwWFVXdkt5SDRQc1BpaUg0QlQ2TEtXV2VBbmxpUl9HVFg4U1lrVkE2TEJqYjI1dEg3ZlJnaUZFZmROQ2VmQi12czg4ZjAzalJNTlRNa054TWhaTG9XX1h6YjF2c040anFRNmppUEVlME5GTkQ0eE9scE56TWk?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-444",
+    "date": "2026-12-28",
+    "title": "Trump commits $10 billion for Board of Peace, others pledge $7 billion for Gaza relief - WPDE",
+    "amount": 10000000000,
+    "amount_display": "$10B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMi8wJBVV95cUxNWnBQc3ZlODFBcE5ZRDhJOE90OXg2clZSRk9acFAwN1Q0UHk5ZEJPOElMeXhyd3VxamdjVloybE83LWxYdHdRaHQzaWtpRjgzTVgyS3ZBZWZHamZreUhaRV9wYTA5dWJZUWNWbDVTb2dfMHVlZ3Z6UUozaGVKR1NGZWh1cnhQSnhESjlrbFBpWVNkWlNDdmlXakxhQlVTUUE4LWhpQmxTT0JrYjNKRWFFY1pZTk1sVEFneHRzdzlMOGNWdVY4eC1LdkN0eHd6cktEY1dTSXRUT3FBdGJPWnJzNk9RNTd4VHZCRHNjMUFHRUNjd013UjVtT2xPYlF3QVQwTFBvWUxxbWxKMkFFVlRFcEd5eHdocjBoWS13ZDI0OUxUTWhiNUhIeFVKQ040ZUpTV3I2dlJSams2TlA5VFBNUHVmMGxJcWZmWkRFNjgxQ2tDMWVKckVxUk0zcmF4TG5BczJDQUFGYklJZkdwVEtQM0U5RQ?oc=5\" target=\"_blank\">Trump commits $10 billion for Board of Peace, others pledge $7 billion for Gaza relief</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WPDE</font>",
+    "sources": [
+      {
+        "name": "WPDE",
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNWnBQc3ZlODFBcE5ZRDhJOE90OXg2clZSRk9acFAwN1Q0UHk5ZEJPOElMeXhyd3VxamdjVloybE83LWxYdHdRaHQzaWtpRjgzTVgyS3ZBZWZHamZreUhaRV9wYTA5dWJZUWNWbDVTb2dfMHVlZ3Z6UUozaGVKR1NGZWh1cnhQSnhESjlrbFBpWVNkWlNDdmlXakxhQlVTUUE4LWhpQmxTT0JrYjNKRWFFY1pZTk1sVEFneHRzdzlMOGNWdVY4eC1LdkN0eHd6cktEY1dTSXRUT3FBdGJPWnJzNk9RNTd4VHZCRHNjMUFHRUNjd013UjVtT2xPYlF3QVQwTFBvWUxxbWxKMkFFVlRFcEd5eHdocjBoWS13ZDI0OUxUTWhiNUhIeFVKQ040ZUpTV3I2dlJSams2TlA5VFBNUHVmMGxJcWZmWkRFNjgxQ2tDMWVKckVxUk0zcmF4TG5BczJDQUFGYklJZkdwVEtQM0U5RQ?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-445",
+    "date": "2026-02-24",
+    "title": "Trump Pledges $10B For His ‘Board Of Peace’ Without Authorization From Congress, Critics Call I... - uPolitics",
+    "amount": 10000000000,
+    "amount_display": "$10B",
+    "category": "us_taxpayer",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWkdob2l0T3BMcVJVLWZOYUJPbFNDTzFVOWNmUDRkR0Q1bXRTclR1elJxbFNIdlVDOWJIbUJ3SzVvUlRhbEpMcUtwZ2ZxRld1OUFneUpMakIwX1NJNHZZR2Qtdl9ESEUxQWpraGFWUE5GTi12YzRoalNLaGNta0NCZFlQWXdFM3JmSjdFRzVVMVVIRUh4azFGU21NMDVhOW9UVEpDZzdNVjAtZHFFdm1iTDQ4Tm9oLWRtYzJmaUU3eS1qQXZ5dk9zaEhqdzRKVEhCelBz0gHTAUFVX3lxTFBaR2hvaXRPcExxUlUtZk5hQk9sU0NPMVU5Y2ZQNGRHRDVtdFNyVHV6UnFsU0h2VUM5YkhtQndLNW9SVGFsSkxxS3BnZnFGV3U5QWd5SkxqQjBfU0k0dllHZC12X0RIRTFBamtoYVZQTkZOLXZjNGhqU0toY21rQ0JkWVBZd0UzcmZKN0VHNVUxVUhFSHhrMUZTbU0wNWE5b1RUSkNnN01WMC1kcUV2bWJMNDhOb2gtZG1jMmZpRTd5LWpBdnl2T3NoSGp3NEpUSEJ6UHM?oc=5\" target=\"_blank\">Trump Pledges $10B For His ‘Board Of Peace’ Without Authorization From Congress, Critics Call I...</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">uPolitics</font>",
+    "sources": [
+      {
+        "name": "uPolitics",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWkdob2l0T3BMcVJVLWZOYUJPbFNDTzFVOWNmUDRkR0Q1bXRTclR1elJxbFNIdlVDOWJIbUJ3SzVvUlRhbEpMcUtwZ2ZxRld1OUFneUpMakIwX1NJNHZZR2Qtdl9ESEUxQWpraGFWUE5GTi12YzRoalNLaGNta0NCZFlQWXdFM3JmSjdFRzVVMVVIRUh4azFGU21NMDVhOW9UVEpDZzdNVjAtZHFFdm1iTDQ4Tm9oLWRtYzJmaUU3eS1qQXZ5dk9zaEhqdzRKVEhCelBz0gHTAUFVX3lxTFBaR2hvaXRPcExxUlUtZk5hQk9sU0NPMVU5Y2ZQNGRHRDVtdFNyVHV6UnFsU0h2VUM5YkhtQndLNW9SVGFsSkxxS3BnZnFGV3U5QWd5SkxqQjBfU0k0dllHZC12X0RIRTFBamtoYVZQTkZOLXZjNGhqU0toY21rQ0JkWVBZd0UzcmZKN0VHNVUxVUhFSHhrMUZTbU0wNWE5b1RUSkNnN01WMC1kcUV2bWJMNDhOb2gtZG1jMmZpRTd5LWpBdnl2T3NoSGp3NEpUSEJ6UHM?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
