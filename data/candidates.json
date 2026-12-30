@@ -7342,5 +7342,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" allocate"
+  },
+  {
+    "id": "ev-446",
+    "date": "2026-02-15",
+    "title": "Trump says members of his Board of Peace pledged over $5 billion for Gaza - USA Today",
+    "amount": 5000000000,
+    "amount_display": "$5B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2dPVVE2MFFkcUZoaVZuUmJYT0UwSHFvcWFNSXNadnVuVVNGVGZYOFFPZHEwS2VBTlNxeFhOQjFDSmR0T3FOYzVkLURETjhSbG1YRkM5RkkxSXpnQ0xmcTd5VlVrWklTbXdPQXNsZjUzQm12Zk5VZ3V4YWM0SzhQMlc4QXhrU2ktb1FObW1zTXNmT05nM1NCU3lvQlBveVdjekQ4?oc=5\" target=\"_blank\">Trump says members of his Board of Peace pledged over $5 billion for Gaza</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
+    "sources": [
+      {
+        "name": "USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2dPVVE2MFFkcUZoaVZuUmJYT0UwSHFvcWFNSXNadnVuVVNGVGZYOFFPZHEwS2VBTlNxeFhOQjFDSmR0T3FOYzVkLURETjhSbG1YRkM5RkkxSXpnQ0xmcTd5VlVrWklTbXdPQXNsZjUzQm12Zk5VZ3V4YWM0SzhQMlc4QXhrU2ktb1FObW1zTXNmT05nM1NCU3lvQlBveVdjekQ4?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
