@@ -7378,5 +7378,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-448",
+    "date": "2026-02-16",
+    "title": "Trump Announces $5 Billion Pledge for Gaza Reconstruction - ClashReport",
+    "amount": 5000000000,
+    "amount_display": "$5B",
+    "category": "us_taxpayer",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZWptMXZ5Uy16RzdsX01ZcUNHRzRJbTJ1dzhIcUtjWDZkM0h5Ymp1Xy1jUEVOS0JSdGFKUWRtWEhlNzlELWotN3U5N3dLTTlRSjdWS3hLQUl6aEZESjlVNTdUdG5PTUtLeFVhNlRjU2xBOFhKQjVzb3F4MjFIQUNxVldWUVFQejVlTGtSSnlaVDBER3VhWnFHZk9rRlJaazlxaklJLXhfeldEU3hEX1Rjc1JSNVctYm1nMXh6bXRDeTRjVE5pRUhZM3hLb0tCWjFscDJwdkVBQQ?oc=5\" target=\"_blank\">Trump Announces $5 Billion Pledge for Gaza Reconstruction</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ClashReport</font>",
+    "sources": [
+      {
+        "name": "ClashReport",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZWptMXZ5Uy16RzdsX01ZcUNHRzRJbTJ1dzhIcUtjWDZkM0h5Ymp1Xy1jUEVOS0JSdGFKUWRtWEhlNzlELWotN3U5N3dLTTlRSjdWS3hLQUl6aEZESjlVNTdUdG5PTUtLeFVhNlRjU2xBOFhKQjVzb3F4MjFIQUNxVldWUVFQejVlTGtSSnlaVDBER3VhWnFHZk9rRlJaazlxaklJLXhfeldEU3hEX1Rjc1JSNVctYm1nMXh6bXRDeTRjVE5pRUhZM3hLb0tCWjFscDJwdkVBQQ?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
