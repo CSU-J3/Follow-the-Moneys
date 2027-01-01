@@ -7360,5 +7360,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-447",
+    "date": "2026-12-23",
+    "title": "Gianni Infantino’s $75M Trump Peace Board Pledge Reportedly Excluded FIFA Council From Approval Process - NewsBreak: Local News & Alerts",
+    "amount": 75000000,
+    "amount_display": "$75M",
+    "category": "international",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxPczdPa18tYm0wMnhUTFZlY1diSm40X29ydWhBa1R2bjNYM1VabFduaFN1dDRPZEZjdzVBdFl4YkoxUnMtQWw2T3hsWC11WktHNFFYWHkwN0RiOEhUV01HcGhzWndOaTBJamhkMmxPRk1zRk1pTnhZUUVORGFBdWtQZHZ3WkpyeE1nbjlXOFkzd3hmekt6STM1bndkSlI3N2hUWWtRYWN1NjFrVjVzeFN2cmxKMHVqajJSR080RC1VRS1QLXdmaTVheWFnRFZpSnpLTTRwWGxJUHRuRXJLaGd3X0JISzF4WWIyQnZTbFBPQzlDcjgzZVg3S2o3b252MDg2?oc=5\" target=\"_blank\">Gianni Infantino’s $75M Trump Peace Board Pledge Reportedly Excluded FIFA Council From Approval Process</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+    "sources": [
+      {
+        "name": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPczdPa18tYm0wMnhUTFZlY1diSm40X29ydWhBa1R2bjNYM1VabFduaFN1dDRPZEZjdzVBdFl4YkoxUnMtQWw2T3hsWC11WktHNFFYWHkwN0RiOEhUV01HcGhzWndOaTBJamhkMmxPRk1zRk1pTnhZUUVORGFBdWtQZHZ3WkpyeE1nbjlXOFkzd3hmekt6STM1bndkSlI3N2hUWWtRYWN1NjFrVjVzeFN2cmxKMHVqajJSR080RC1VRS1QLXdmaTVheWFnRFZpSnpLTTRwWGxJUHRuRXJLaGd3X0JISzF4WWIyQnZTbFBPQzlDcjgzZVg3S2o3b252MDg2?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" pledge"
   }
 ]
