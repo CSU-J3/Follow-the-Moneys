@@ -7432,5 +7432,23 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" billion"
+  },
+  {
+    "id": "ev-451",
+    "date": "2026-02-19",
+    "title": "Trump unveils $10B Gaza pledge as global donors back plan: 'Every dollar spent is an investment' - MEAWW News",
+    "amount": 10000000000,
+    "amount_display": "$10B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVljakFYYXpWTlRuellSQzNpQi1jdk1MVG5NaWNfMEhNU216U1QzbndtTEw3TFpQdzRTT0trZjA2b3ZDaWMxcjZwdGo4ME5xQmFLQzVVaWc1QUx0b2dZY1BHcG1OOXFTeEc0bXNKY3FWa2VsTmx1NlhzVDdFY21RMnYxRmltWmJEWXl6aGRIenVhUGg1QXBkZ2ttNER5NnlXdnM3dU4ybzVxemlIandxdDZDOFo5NEE?oc=5\" target=\"_blank\">Trump unveils $10B Gaza pledge as global donors back plan: 'Every dollar spent is an investment'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MEAWW News</font>",
+    "sources": [
+      {
+        "name": "MEAWW News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVljakFYYXpWTlRuellSQzNpQi1jdk1MVG5NaWNfMEhNU216U1QzbndtTEw3TFpQdzRTT0trZjA2b3ZDaWMxcjZwdGo4ME5xQmFLQzVVaWc1QUx0b2dZY1BHcG1OOXFTeEc0bXNKY3FWa2VsTmx1NlhzVDdFY21RMnYxRmltWmJEWXl6aGRIenVhUGg1QXBkZ2ttNER5NnlXdnM3dU4ybzVxemlIandxdDZDOFo5NEE?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" allocate"
   }
 ]
