@@ -7396,5 +7396,41 @@
     ],
     "_collector": "news",
     "_query": "\"Board of Peace\" pledge"
+  },
+  {
+    "id": "ev-449",
+    "date": "2026-12-18",
+    "title": "Board of Peace urges Israel to free $1 billion for Gaza rebuilding - https://www.newsage.in/",
+    "amount": 1000000000,
+    "amount_display": "$1B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1wWjFtQk9TaDFHOE1LSy1oZ1F2N29KSmZWU1ZfSjdUdGRLUEdJVnlMdzAzNGVENlVEZm11ZFNONGVXRFFWQktvS0NIN2Jyd25rdHdrM2Yxb0VUYTJUQ2xQdjlyMmYyZ1JBQm1kaDYtYjNadw?oc=5\" target=\"_blank\">Board of Peace urges Israel to free $1 billion for Gaza rebuilding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.newsage.in/</font>",
+    "sources": [
+      {
+        "name": "https://www.newsage.in/",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wWjFtQk9TaDFHOE1LSy1oZ1F2N29KSmZWU1ZfSjdUdGRLUEdJVnlMdzAzNGVENlVEZm11ZFNONGVXRFFWQktvS0NIN2Jyd25rdHdrM2Yxb0VUYTJUQ2xQdjlyMmYyZ1JBQm1kaDYtYjNadw?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" transfer"
+  },
+  {
+    "id": "ev-450",
+    "date": "2027-01-01",
+    "title": "Palestinian vice president says $5.5 billion in withheld tax revenues must be returned, calls for elections in 2027 | PNN - Palestine News Network (PNN)",
+    "amount": 5500000000,
+    "amount_display": "$5.5B",
+    "category": "uncategorized",
+    "status": null,
+    "detail": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DbjZHSmFyU29XTDZWVktOZ1BDSkJtaHFjaGlTbWd1ZElDTC1IS2dwUllQU2hZVnh0cFh3TnRqMUp3Mk8xbWhFT2gtaW1pUDZITlJrYVFn?oc=5\" target=\"_blank\">Palestinian vice president says $5.5 billion in withheld tax revenues must be returned, calls for elections in 2027 | PNN</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Palestine News Network (PNN)</font>",
+    "sources": [
+      {
+        "name": "Palestine News Network (PNN)",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DbjZHSmFyU29XTDZWVktOZ1BDSkJtaHFjaGlTbWd1ZElDTC1IS2dwUllQU2hZVnh0cFh3TnRqMUp3Mk8xbWhFT2gtaW1pUDZITlJrYVFn?oc=5"
+      }
+    ],
+    "_collector": "news",
+    "_query": "\"Board of Peace\" billion"
   }
 ]
